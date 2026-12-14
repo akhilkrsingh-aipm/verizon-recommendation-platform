@@ -42,6 +42,6 @@ Recommendations moved from generic, rules-ranked lists to real-time, context-awa
 
 The same pattern, models proposing inside a rule-governed system, drives my current build, [**Debit Detective**](https://akhilkrsingh-aipm.pages.dev).
 
-[LinkedIn](https://linkedin.com/in/akhil-singh-product-leader) · [Portfolio](https://akhilkrsingh-aipm.pages.dev) · [GitHub](https://github.com/akhilkrsingh-aipm)
+[LinkedIn](https://linkedin.com/in/akhil-singh-product-leader) · [Portfolio](https://portfolio.akhilkrsingh.workers.dev/) · [GitHub](https://github.com/akhilkrsingh-aipm)
 
 
